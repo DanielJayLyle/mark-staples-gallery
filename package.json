@@ -9,31 +9,31 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@fontsource-variable/montserrat": "^5.3.0",
-    "@fontsource-variable/unbounded": "^5.3.0",
-    "@fontsource/caveat-brush": "^5.3.0",
-    "@fontsource/knewave": "^5.3.0",
-    "@fontsource/nanum-pen-script": "^5.3.0",
-    "@fontsource/permanent-marker": "5.3.0",
-    "@fontsource/rock-salt": "^5.3.0",
-    "@fontsource/rubik-spray-paint": "5.3.0",
-    "@fontsource/sedgwick-ave-display": "^5.3.0",
-    "@sanity/client": "8.14.1",
+    "@fontsource-variable/montserrat": "^5.3.1",
+    "@fontsource-variable/unbounded": "^5.3.1",
+    "@fontsource/caveat-brush": "^5.3.1",
+    "@fontsource/knewave": "^5.3.1",
+    "@fontsource/nanum-pen-script": "^5.3.1",
+    "@fontsource/permanent-marker": "5.3.1",
+    "@fontsource/rock-salt": "^5.3.1",
+    "@fontsource/rubik-spray-paint": "5.3.1",
+    "@fontsource/sedgwick-ave-display": "^5.3.1",
+    "@sanity/client": "8.18.0",
     "@vercel/analytics": "2.0.1",
-    "next": "16.4.3",
-    "next-sanity": "13.4.0",
+    "next": "16.5.0",
+    "next-sanity": "13.5.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "sanity": "6.21.0",
-    "styled-components": "6.6.0",
+    "sanity": "6.27.0",
+    "styled-components": "6.7.0",
     "three": "0.128.0"
   },
   "devDependencies": {
-    "@types/node": "22.20.5",
-    "@types/react": "19.3.0",
+    "@types/node": "22.20.7",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "@types/three": "0.128.0",
-    "typescript": "5.6.3"
+    "typescript": "5.9.3"
   },
   "engines": {
     "node": "22.x"
