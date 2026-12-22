@@ -120,7 +120,7 @@ export default function Lightbox({ cards, index, onClose, onIndex, studio = fals
         <aside className="lb-info">
           {card.collection && !studio && <div className="lb-eyebrow">{card.collection}</div>}
           {label && <h2 className={card.title ? '' : 'untitled'}>{label}</h2>}
-          {!studio && (card.sold || card.statusText) && <div className="lb-status">{card.sold && <span className="dot" aria-hidden="true" />}{card.sold ? 'Sold' : card.statusText}</div>}
+          {!studio && (card.sold || card.statusText) && <div className="lb-status">{card.sold && <span className="dot" aria-hidden="true" />}{card.sold ? (card.soldNote ? (/^sold\b/i.test(card.soldNote) ? card.soldNote : `Sold · ${card.soldNote}`) : 'Sold') : card.statusText}</div>}
           {card.note && <p className="lb-note">{card.note}</p>}
           {n > 1 && (
             <div className="lb-thumbs" role="tablist" aria-label="Photos of this piece">
